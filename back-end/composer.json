@@ -1,0 +1,20 @@
+{
+    "name": "joaobarletta/teste-tecnico-cep",
+    "description": "API REST para consulta de CEP",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "jaoBarletta",
+            "email": "joaovicbarletta@gmail.com"
+        }
+    ],
+    "require": {
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
